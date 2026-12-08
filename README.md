@@ -35,16 +35,16 @@ Previously, I worked as a **Senior Machine Learning Engineer / Team Lead**, deli
 - **I improve:** retrieval quality, latency, evaluation, deployment reliability, observability, and security.
 - **I bring:** 3+ years of combined industry and research experience, plus hands-on implementations that can be cloned and reproduced.
 
-### Choose a project
+### Recruiter route
 
-| If you are exploring... | Start here |
-|:--|:--|
-| Agentic bilingual RAG | [Muhawir](https://github.com/FaizanAKhan786/muhawir) |
-| Arabic voice and WebSockets | [SADA Voice AI](https://github.com/FaizanAKhan786/sada-voice-ai) |
-| Gulf Arabic model adaptation | [Lahja](https://github.com/FaizanAKhan786/lahja) |
-| Private/offline AI platforms | [Offline Enterprise Copilot](https://github.com/FaizanAKhan786/offline-enterprise-copilot) |
-| AI security and red teaming | [Agentic Red-Team Auditor](https://github.com/FaizanAKhan786/agentic-redteam-auditor) |
-| Interview practice workflows | [InterviewLens AI](https://github.com/FaizanAKhan786/interviewlens-ai) |
+| Explore | Technical challenge | Engineering evidence |
+|:--|:--|:--|
+| [Muhawir](https://github.com/FaizanAKhan786/muhawir) | Bilingual agentic RAG with tool use and grounded answers | LangGraph workflows, Qdrant retrieval, RAGAS evaluation, Docker, CI |
+| [SADA Voice AI](https://github.com/FaizanAKhan786/sada-voice-ai) | Interruptible Arabic/English voice interaction over the browser | WebSockets, streaming UI, service architecture, live deployment, CI |
+| [Lahja](https://github.com/FaizanAKhan786/lahja) | Gulf Arabic adaptation under constrained model resources | QLoRA, configurable data preparation, quantization, local inference API |
+| [Offline Enterprise Copilot](https://github.com/FaizanAKhan786/offline-enterprise-copilot) | Private AI for restricted or cloud-independent environments | Local models, document RAG, Docker, operational integrations |
+| [Agentic Red-Team Auditor](https://github.com/FaizanAKhan786/agentic-redteam-auditor) | Defensive testing of AI agents and retrieval systems | Seeded attack harness, scored findings, CI, safe demonstration boundaries |
+| [InterviewLens AI](https://github.com/FaizanAKhan786/interviewlens-ai) | Structured feedback for recorded interview practice | Multimodal processing, rubrics, FastAPI services, Docker, tests |
 
 ## `02 / FEATURED AI SYSTEMS`
 
