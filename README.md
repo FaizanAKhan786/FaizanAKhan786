@@ -29,6 +29,12 @@ Previously, I worked as a **Senior Machine Learning Engineer / Team Lead**, deli
   </tr>
 </table>
 
+### 60-second profile
+
+- **I build:** bilingual LLM applications, agent workflows, trustworthy RAG, voice systems, and private-first AI platforms.
+- **I improve:** retrieval quality, latency, evaluation, deployment reliability, observability, and security.
+- **I bring:** 3+ years of combined industry and research experience, plus hands-on implementations that can be cloned and reproduced.
+
 ## `02 / FEATURED AI SYSTEMS`
 
 Every project below links to its source, technical architecture and setup guide. The graphics are **original conceptual system illustrations**, not fabricated UI screenshots.
