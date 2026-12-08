@@ -35,6 +35,17 @@ Previously, I worked as a **Senior Machine Learning Engineer / Team Lead**, deli
 - **I improve:** retrieval quality, latency, evaluation, deployment reliability, observability, and security.
 - **I bring:** 3+ years of combined industry and research experience, plus hands-on implementations that can be cloned and reproduced.
 
+### Choose a project
+
+| If you are exploring... | Start here |
+|:--|:--|
+| Agentic bilingual RAG | [Muhawir](https://github.com/FaizanAKhan786/muhawir) |
+| Arabic voice and WebSockets | [SADA Voice AI](https://github.com/FaizanAKhan786/sada-voice-ai) |
+| Gulf Arabic model adaptation | [Lahja](https://github.com/FaizanAKhan786/lahja) |
+| Private/offline AI platforms | [Offline Enterprise Copilot](https://github.com/FaizanAKhan786/offline-enterprise-copilot) |
+| AI security and red teaming | [Agentic Red-Team Auditor](https://github.com/FaizanAKhan786/agentic-redteam-auditor) |
+| Interview practice workflows | [InterviewLens AI](https://github.com/FaizanAKhan786/interviewlens-ai) |
+
 ## `02 / FEATURED AI SYSTEMS`
 
 Every project below links to its source, technical architecture and setup guide. The graphics are **original conceptual system illustrations**, not fabricated UI screenshots.
